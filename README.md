@@ -1,6 +1,6 @@
 # Observatoire Scalon — Recensements des entreprises locales en France
 
-**Site officiel :** [scalon.fr](https://scalon.fr/) · **Observatoire :** [scalon.fr/observatoire](https://scalon.fr/observatoire) · **Calculateur de marché local :** [scalon.fr/outils/tam-local](https://scalon.fr/outils/tam-local)
+**Site officiel :** [scalon.fr](https://scalon.fr/) · **Observatoire :** [scalon.fr/observatoire](https://scalon.fr/observatoire) · **Calculateur de marché local :** [scalon.fr/outils/tam-local](https://scalon.fr/outils/tam-local) · **LinkedIn :** [linkedin.com/company/getscalon](https://www.linkedin.com/company/getscalon)
 
 [Scalon](https://scalon.fr/) recense et qualifie les entreprises locales du monde physique (commerces, ateliers, cabinets, points de vente, collectivités) en croisant les registres officiels ouverts (Insee Sirene, FINESS, COG, annuaires sectoriels publics) avec les signaux d'ouverture terrain.
 
